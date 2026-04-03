@@ -1,4 +1,4 @@
-# Claude-Code-Elixir
+# SOTA Inference Setup
 
 Self-hosted coding-agent stack designed to get close to Claude Code / Codex workflow quality while cutting paid frontier usage hard.
 
@@ -68,7 +68,7 @@ The realistic target is "roughly 90% of the workflow value at much lower recurri
 
 This gives you one stable surface area even when you change models.
 
-See [architecture.md](/home/senik/Desktop/claude-code-elixir/docs/architecture.md).
+See [architecture.md](/home/senik/Desktop/sota-inference-setup/docs/architecture.md).
 
 ## Model Strategy
 
@@ -95,7 +95,7 @@ Escalate to hosted for:
 - repeated failed verification loops
 - hard reasoning over long context
 
-See [providers.md](/home/senik/Desktop/claude-code-elixir/docs/providers.md).
+See [providers.md](/home/senik/Desktop/sota-inference-setup/docs/providers.md).
 
 ## Client Strategy
 
@@ -112,12 +112,12 @@ That means your clients do not need to know whether a task is using:
 
 This is how you avoid rebuilding your workflow every time you change providers.
 
-See [clients.md](/home/senik/Desktop/claude-code-elixir/docs/clients.md).
+See [clients.md](/home/senik/Desktop/sota-inference-setup/docs/clients.md).
 
 ## Repo Layout
 
 ```text
-claude-code-elixir/
+sota-inference-setup/
 ├── README.md
 ├── .env.example
 ├── .gitignore
@@ -156,7 +156,7 @@ claude-code-elixir/
    - install LiteLLM
    - copy `.env.example` to `.env`
    - set your `ZAI_API_KEY`, `MOONSHOT_API_KEY`, and `LITELLM_MASTER_KEY`
-   - edit [litellm.config.yaml](/home/senik/Desktop/claude-code-elixir/configs/litellm.config.yaml) if your LM Studio port or model id differs
+   - edit [litellm.config.yaml](/home/senik/Desktop/sota-inference-setup/configs/litellm.config.yaml) if your LM Studio port or model id differs
 
 3. Start the gateway:
 
@@ -194,7 +194,7 @@ The clean mobile path is:
 
 This ThinkPad currently does **not** have `sshd` active, so the M1 should be treated as the always-on agent box.
 
-See [termius.md](/home/senik/Desktop/claude-code-elixir/docs/termius.md).
+See [termius.md](/home/senik/Desktop/sota-inference-setup/docs/termius.md).
 
 ## Cost Strategy
 
@@ -207,7 +207,7 @@ Recommended policy:
 - use `GLM-5` and `Kimi K2.5` only when verification or task complexity justifies it
 - drop duplicate premium subscriptions once your benchmark set is stable
 
-See [cost-control.md](/home/senik/Desktop/claude-code-elixir/docs/cost-control.md).
+See [cost-control.md](/home/senik/Desktop/sota-inference-setup/docs/cost-control.md).
 
 ## What To Keep Paying For
 
@@ -230,7 +230,7 @@ Every coding task should follow:
 
 That is where most of the quality gap gets closed.
 
-See [operations.md](/home/senik/Desktop/claude-code-elixir/docs/operations.md) and [reviewer.md](/home/senik/Desktop/claude-code-elixir/prompts/reviewer.md).
+See [operations.md](/home/senik/Desktop/sota-inference-setup/docs/operations.md) and [reviewer.md](/home/senik/Desktop/sota-inference-setup/prompts/reviewer.md).
 
 ## References
 
