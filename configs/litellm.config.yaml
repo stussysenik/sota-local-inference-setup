@@ -1,0 +1,29 @@
+model_list:
+  - model_name: local-fast
+    litellm_params:
+      model: openai/gemma-4
+      api_base: os.environ/LMSTUDIO_BASE_URL
+      api_key: "not-needed"
+
+  - model_name: remote-code
+    litellm_params:
+      model: openai/glm-5
+      api_base: os.environ/ZAI_BASE_URL
+      api_key: os.environ/ZAI_API_KEY
+
+  - model_name: remote-deep
+    litellm_params:
+      model: openai/kimi-k2.5
+      api_base: os.environ/MOONSHOT_BASE_URL
+      api_key: os.environ/MOONSHOT_API_KEY
+
+  - model_name: review
+    litellm_params:
+      model: openai/glm-5
+      api_base: os.environ/ZAI_BASE_URL
+      api_key: os.environ/ZAI_API_KEY
+
+litellm_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY
+  drop_params: true
+  set_verbose: false

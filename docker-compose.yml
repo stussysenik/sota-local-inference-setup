@@ -1,0 +1,12 @@
+services:
+  litellm:
+    image: docker.litellm.ai/berriai/litellm:main-latest
+    container_name: litellm-gateway
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./configs/litellm.config.yaml:/app/config.yaml:ro
+    ports:
+      - "${LITELLM_PORT:-4000}:4000"
+    command: ["--config", "/app/config.yaml", "--port", "4000"]
